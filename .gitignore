@@ -13,3 +13,4 @@ dist
 .env
 .env.*
 preview/out.svg
+preview/out-44.svg
